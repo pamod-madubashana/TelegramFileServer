@@ -70,7 +70,7 @@ while the remaining areas are still placeholders or planned expansions.
 ## Quickstart
 
 ```bash
-git clone https://github.com/The-KLYRO/TelegramFileServer.git
+git clone https://github.com/pamod-madubashana/TelegramFileServer.git
 cd TelegramFileServer
 git checkout v2
 cargo build --workspace
