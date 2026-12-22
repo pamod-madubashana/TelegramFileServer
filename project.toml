@@ -1,0 +1,12 @@
+schema_version = 1
+
+[publish]
+enabled = true
+
+[project]
+progress = 100
+status = "released"
+
+[display]
+featured = true
+order = 3
