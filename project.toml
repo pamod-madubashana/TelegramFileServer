@@ -10,3 +10,52 @@ status = "released"
 [display]
 featured = true
 order = 3
+
+# Content of the project page on pamod.dev
+[page]
+tagline = "Your files, in Telegram. Served as your own cloud drive"
+highlights = [
+  "Keeps your files in Telegram, with no third-party cloud account",
+  "Multi-user, with private file ownership",
+  "Resumable downloads and direct links",
+  "Open source under the MIT license",
+]
+
+[[page.screenshots]]
+file = "assets/social-card.png"
+caption = ""
+
+[[page.tabs]]
+title = "Getting started"
+body = """
+```bash
+git clone https://github.com/pamod-madubashana/TelegramFileServer.git
+cd TelegramFileServer
+git checkout v2
+cargo build --workspace
+cargo run -p tfs
+```
+
+The setup wizard opens on `http://127.0.0.1:8090`, or on the port set in `PORT`. It asks for your MongoDB connection string and Telegram account details, then stores them encrypted.
+"""
+
+[[page.tabs]]
+title = "Features"
+body = """
+- A file explorer and gallery in the browser
+- Resumable downloads with ranged HTTP streaming
+- Direct links for downloading and playing media
+- Per-user access and file ownership
+- Folders and metadata stored in MongoDB
+- A setup wizard with encrypted configuration
+- Live progress and status updates
+"""
+
+[[page.tabs]]
+title = "Project status"
+body = """
+The core transfer engine, setup flow, HTTP API and browser UI are connected end to end.
+
+- Final validation against live Telegram is pending
+- Editing notes, forwarding and indexing phone uploads are not yet supported
+"""
